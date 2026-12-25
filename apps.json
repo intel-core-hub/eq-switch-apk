@@ -1,0 +1,13 @@
+{
+  "apps": [
+    {"pkg": "jp.intel.hissu", "name": "必須リマインダー", "base": "https://raw.githubusercontent.com/intel-core-hub/eq-switch-apk/main/hissu-reminder/", "about": "カレンダーの【必須】を、済んだを押すまで知らせる", "needs": ["calendar"]},
+    {"pkg": "jp.intel.phonedoctor", "name": "スマホ診断", "base": "", "about": "不調の記録・掃除・天気ウィジェット", "needs": ["usage"]},
+    {"pkg": "jp.intel.eqswitch", "name": "EQ自動切替", "base": "https://raw.githubusercontent.com/intel-core-hub/eq-switch-apk/main/", "about": "機器とアーティストでPowerampの音を切り替える", "needs": ["notification"]},
+    {"pkg": "jp.intel.linesorter", "name": "LINE仕分け", "base": "https://raw.githubusercontent.com/intel-core-hub/eq-switch-apk/main/line-sorter/", "about": "LINEの通知を仕分けて、公式などを消す", "needs": ["notification", "usage"]},
+    {"pkg": "jp.intel.skillwatch", "name": "スキル見張り", "base": "https://raw.githubusercontent.com/intel-core-hub/eq-switch-apk/main/skillwatch/", "about": "ポケスリの開きどきを知らせる", "needs": ["usage"]},
+    {"pkg": "jp.intel.photoorganizer", "name": "写真整理", "base": "https://raw.githubusercontent.com/intel-core-hub/eq-switch-apk/main/photo-organizer/", "about": "写真を年月と種類で振り分ける", "needs": []},
+    {"pkg": "jp.intel.freewifi", "name": "FreeWiFi Auto", "base": "https://raw.githubusercontent.com/intel-core-hub/freewifi-auto-apk/main/", "about": "フリーWi-Fiのログインを自動で済ませる", "needs": ["battery"]},
+    {"pkg": "jp.intel.keibatsugi", "name": "馬券 次", "base": "https://raw.githubusercontent.com/intel-core-hub/keiba-tsugi-apk/main/", "about": "「次」を送る時刻を知らせる", "needs": []},
+    {"pkg": "jp.intel.apphub", "name": "自作アプリ", "base": "https://raw.githubusercontent.com/intel-core-hub/eq-switch-apk/main/app-hub/", "about": "このアプリ。まとめて入れる・更新する", "needs": []}
+  ]
+}
