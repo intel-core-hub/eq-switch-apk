@@ -1,6 +1,7 @@
 {
   "apps": [
     {"pkg": "jp.intel.hissu", "name": "必須リマインダー", "base": "https://raw.githubusercontent.com/intel-core-hub/eq-switch-apk/main/hissu-reminder/", "about": "カレンダーの【必須】を、済んだを押すまで知らせる", "needs": ["calendar"]},
+    {"pkg": "jp.intel.inshi", "name": "院試タイマー", "base": "https://raw.githubusercontent.com/intel-core-hub/eq-switch-apk/main/inshi-timer/", "about": "過去問を本番の時間で計り、採点と解き直しを管理する", "needs": []},
     {"pkg": "jp.intel.phonedoctor", "name": "スマホ診断", "base": "", "about": "不調の記録・掃除・天気ウィジェット", "needs": ["usage"]},
     {"pkg": "jp.intel.eqswitch", "name": "EQ自動切替", "base": "https://raw.githubusercontent.com/intel-core-hub/eq-switch-apk/main/", "about": "機器とアーティストでPowerampの音を切り替える", "needs": ["notification"]},
     {"pkg": "jp.intel.linesorter", "name": "LINE仕分け", "base": "https://raw.githubusercontent.com/intel-core-hub/eq-switch-apk/main/line-sorter/", "about": "LINEの通知を仕分けて、公式などを消す", "needs": ["notification", "usage"]},

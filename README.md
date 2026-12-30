@@ -8,6 +8,7 @@
 |---|---|
 | 自作アプリ（まとめて入れる・更新する） | [AppHub.apk](https://github.com/intel-core-hub/eq-switch-apk/raw/main/app-hub/AppHub.apk) |
 | 必須リマインダー | [Hissu.apk](https://github.com/intel-core-hub/eq-switch-apk/raw/main/hissu-reminder/Hissu.apk) |
+| 院試タイマー | [Inshi.apk](https://github.com/intel-core-hub/eq-switch-apk/raw/main/inshi-timer/Inshi.apk) |
 | EQ自動切替 | [EqSwitch.apk](https://github.com/intel-core-hub/eq-switch-apk/raw/main/EqSwitch.apk) |
 | LINE仕分け | [LineSorter.apk](https://github.com/intel-core-hub/eq-switch-apk/raw/main/line-sorter/LineSorter.apk) |
 | スキル見張り | [SkillWatch.apk](https://github.com/intel-core-hub/eq-switch-apk/raw/main/skillwatch/SkillWatch.apk) |
