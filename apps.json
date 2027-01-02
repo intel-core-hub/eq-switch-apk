@@ -10,6 +10,7 @@
     {"pkg": "jp.intel.freewifi", "name": "FreeWiFi Auto", "base": "https://raw.githubusercontent.com/intel-core-hub/freewifi-auto-apk/main/", "about": "フリーWi-Fiのログインを自動で済ませる", "needs": ["battery"]},
     {"pkg": "jp.intel.keibatsugi", "name": "馬券 次", "base": "https://raw.githubusercontent.com/intel-core-hub/keiba-tsugi-apk/main/", "about": "「次」を送る時刻を知らせる", "needs": []},
     {"pkg": "jp.intel.utawari", "name": "櫻坂アプリ", "base": "https://raw.githubusercontent.com/intel-core-hub/eq-switch-apk/main/utawari/", "about": "今歌っている人と、卒業メンバーの空きポジを表示する（旧 歌割り帳）", "needs": ["notification"]},
+    {"pkg": "jp.intel.notiwidget", "name": "通知ふりわけ", "base": "https://raw.githubusercontent.com/intel-core-hub/eq-switch-apk/main/notif-widget/", "about": "通知を音ありとサイレントに分けて並べるウィジェット", "needs": ["notification"]},
     {"pkg": "jp.intel.apphub", "name": "自作アプリ", "base": "https://raw.githubusercontent.com/intel-core-hub/eq-switch-apk/main/app-hub/", "about": "このアプリ。まとめて入れる・更新する", "needs": []}
   ]
 }
